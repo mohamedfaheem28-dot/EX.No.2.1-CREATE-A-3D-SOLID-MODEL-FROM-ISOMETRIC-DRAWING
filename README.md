@@ -12,65 +12,72 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+1 . Open Autodesk Fusion 360 and create a new design.
 
-   Select Sketch > Create Sketch.
+2. Click on Create Sketch and select the XY Planeto start drawingg the rectangle.
+<img width="792" height="415" alt="image" src="https://github.com/user-attachments/assets/9ec840f2-a8d0-49d7-bb9e-7018567636fd" />
 
- ### STEP-2:  Select the Sketch Plane
+3. Draw a rectangle using the Rectangle tool to form the base ofthe component. Apply the
+dimensions according to the given reference drawing.
 
-   Select the Front (XZ) Plane
+4. Click Finish Sketch and select Extrude. E.Qrude the rectangle to the required height to
+create the main rectangular block
+<img width="317" height="316" alt="image" src="https://github.com/user-attachments/assets/2e7a1e09-19aa-44cc-b9c1-fafdee7ae4fa" />
 
-### STEP-3: Create a Rectangle 
+5. Select the front vertical face of the rectangular block and click Create Sketch. Draw a
+circle at the required position using the Circle tool. Apply the diameter as shown in the
+reference drawing (ø50)
+<img width="537" height="447" alt="image" src="https://github.com/user-attachments/assets/3aff99dd-13b6-4384-b682-53d04159e38f" />
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
+6. Click Finish Sketch and use the Extrude command to extend the circle outward, creating
+the large cylindrical projection on the front side ofthe component.
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+7. Select the top face of the rectangular block and click Create Sketch. Draw the profile of
+the raised middle portion using the required lines. Create the inclined edge according to
+the 450 angle shown in the reference drawing.
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
+8. Click Finish Sketch and use Extrude to give the raised profile the required width, forming
+the upper inclined solid portion. Make sure the feature is joined to the main body.
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
+9. Again, select the top face and create a new sketch. Draw a small square usingthe
+Rectangle tool at the rear portion of the block. Apply the dimensions and position
+according to the reference drawing. Finish the sketch and use Extrude to create the small
+raised square projection.
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+10. Select the remaining top surface and create another sketch. Draw a circle at the
+indicated position and applythe diameter of Ø20 as shown in the drawing.
 
+11 . Click Finish Sketch and use the Extrude command to raise the circular profile, forming
+the small cylindrical projection on the top surface.
+
+12. Check the complete 3D model and ensure that all the features are properly joined and
+positioned according to the reference drawing. Adjusttheview to an isometric position to
+clearly observe the final shape.
+
+13. Finally save the component.
+
+14. Switch to the Drawing workspace and select the option to create a new drawing from
+the completed design.
+
+15. Choose the required drawing sheet size and place the base view of the model on the
+sheet.
+
+16. Select the Projected View tool and click on the base view to generate the required
+orthographic projections.
+
+17. Move the projected views to their proper positions to obtain the front, top and side
+views of the model.
+
+18. Adjust the spacing and alignment of the projected views so that they are clearly visible
+on the drawing sheet.
+
+19. Add the necessary dimensions using the Dimension tool wherever required
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
+<img width="788" height="416" alt="image" src="https://github.com/user-attachments/assets/b2673595-7870-4d2c-8d3e-c0a2d841e1eb" />
+<img width="787" height="560" alt="image" src="https://github.com/user-attachments/assets/6269baa7-7f18-4309-b32d-c12f967246e8" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
